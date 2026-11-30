@@ -235,7 +235,7 @@ to a donor User, unique per pair).
    Set `VITE_API_URL` and `VITE_SOCKET_URL` to the backend URL. The included `vercel.json` and `public/_redirects`
    make React Router work on refresh.
 4. Add the deployed links here:
-   - Frontend: _add link_
+   - Frontend: [https://webdev3capston-frontend.vercel.app/](https://webdev3capston-frontend.vercel.app/)
    - Backend: _add link_
 
 ## Known limitations
